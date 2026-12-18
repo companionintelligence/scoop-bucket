@@ -1,5 +1,5 @@
 {
-  "version": "2026.12.17",
+  "version": "2026.12.18",
   "description": "Private, self-hosted memory for your digital life and your AI agents",
   "homepage": "https://ci.computer/memory",
   "license": {
@@ -10,8 +10,8 @@
   "notes": "Companion Memory runs its server in Docker. Install and start Docker Desktop (or another Docker engine with Compose 2.24.4 or newer) before you open the app. The first launch pulls the app's container images (about 3 GB) and, if no Ollama is running or on your PATH, downloads Ollama and up to two models. Uninstalling the app does not stop its containers or delete the Docker volumes that hold your memory; choose Stop Stack in the app's tray menu first if you want the containers stopped.",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/companionintelligence/Companion-Memory/releases/download/desktop-v2026.12.17/Companion.Memory_2026.12.17_x64-setup.exe#/dl.exe",
-      "hash": "ba711fbbc59edd10c32640ea25cd170537d0d6061043c6a001c017664ce09eab"
+      "url": "https://github.com/companionintelligence/Companion-Memory/releases/download/desktop-v2026.12.18/Companion.Memory_2026.12.18_x64-setup.exe#/dl.exe",
+      "hash": "612bf2bef9a998fa5e8fa23ae275affd9c97e2ebf310ecd64c9212042a64d87b"
     }
   },
   "installer": {
